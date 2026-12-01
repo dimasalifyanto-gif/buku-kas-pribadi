@@ -610,9 +610,16 @@ th, td {{
 
 <div class="card">
 
-    <h2>Riwayat Transaksi</h2>
+<h2>Riwayat Transaksi</h2>
 
-    <div class="table-wrap">
+<input
+    type="text"
+    id="cariTransaksi"
+    placeholder="Cari kategori atau catatan..."
+    onkeyup="cariRiwayat()"
+>
+
+<div class="table-wrap">
 
         <table>
 
@@ -671,6 +678,24 @@ function ubahKategori() {{
 
 }}
 
+function cariRiwayat() {{
+
+    const input = document.getElementById("cariTransaksi");
+    const filter = input.value.toLowerCase();
+
+    const tabel = document.querySelector("table tbody");
+    const baris = tabel.getElementsByTagName("tr");
+
+    for (let i = 0; i < baris.length; i++) {{
+
+        const teks = baris[i].textContent.toLowerCase();
+
+        baris[i].style.display =
+            teks.includes(filter) ? "" : "none";
+
+    }}
+
+}}
 </script>
 
 </body>
@@ -808,4 +833,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-16:54 01/12/202616:54 01/12/2026
