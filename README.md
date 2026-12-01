@@ -1,5 +1,7 @@
 # Buku Kas Pribadi
+## Tampilan Aplikasi
 
+![Screenshot Buku Kas Pribadi](hasil.png)
 Aplikasi pencatatan keuangan pribadi berbasis Python dan SQLite.
 
 ## Tentang Proyek
